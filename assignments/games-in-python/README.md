@@ -1,19 +1,50 @@
 
-# 🎮 Hangman Game Challenge
+# 📘 Assignment: Hangman Game
 
-Build the classic word-guessing game using Python strings, loops, and user input.
+## 🎯 Objective
 
-## � What You'll Build
+Build a complete Hangman word-guessing game using Python strings, loops, conditionals, and user input.
 
-Create a Hangman game where players guess letters to reveal a hidden word before running out of attempts.
+## 📝 Tasks
 
-**Skills practiced:** String manipulation, loops, conditionals, random selection
+### 🛠️ Set Up the Game
 
-## ✅ Must Have's
+#### Description
+Create a Python program that prepares a list of possible words and randomly selects one for the player to guess.
 
-Your game must:
-- Randomly select words from a predefined list
-- Accept letter guesses and show current progress (_ _ _ format)
-- Track incorrect guesses remaining
-- End when word is guessed or attempts exhausted
-- Display win/lose messages
+#### Requirements
+Completed program should:
+
+- Store at least 5 words in a list.
+- Use Python's `random` module to select a word.
+- Convert the selected word to lowercase.
+- Create a blank display for the word using underscores, with one underscore per letter.
+- Track the number of incorrect guesses remaining.
+
+### 🛠️ Implement Letter Guessing
+
+#### Description
+Allow the player to enter guesses and update the displayed word when a guess is correct.
+
+#### Requirements
+Completed program should:
+
+- Ask the player to enter one letter at a time.
+- Display the player's progress in `_ _ _` format.
+- Reveal every matching letter after a correct guess.
+- Reduce the remaining attempts after an incorrect guess.
+- Handle repeated guesses by asking the player to enter a new letter.
+- Accept input regardless of letter case.
+
+### 🛠️ Complete the Game Loop
+
+#### Description
+Continue the game until the player reveals the word or runs out of attempts.
+
+#### Requirements
+Completed program should:
+
+- Use a loop to keep accepting guesses until the game is over.
+- Display a win message and the complete word when the player guesses it.
+- Display a lose message and the hidden word when attempts run out.
+- Stop the game after a win or a loss.
